@@ -1,4 +1,4 @@
-﻿namespace H_W_6
+﻿namespace H_W_4
 {
     partial class Form1
     {

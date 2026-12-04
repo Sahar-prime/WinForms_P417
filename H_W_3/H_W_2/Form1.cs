@@ -1,6 +1,6 @@
 using System.Xml.Serialization;
 
-namespace HW_2
+namespace H_W_2
 {
     public partial class Form1 : Form
     {

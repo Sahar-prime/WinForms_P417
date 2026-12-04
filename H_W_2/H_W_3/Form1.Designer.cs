@@ -34,11 +34,9 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(384, 261);
+            ClientSize = new Size(484, 361);
             Name = "Form1";
-            Text = "Работа с мышью и прямоугольником";
-            Paint += Form1_Paint;
-            MouseDown += Form1_MouseDown;
+            Text = "Поймай меня, если сможешь! :)";
             MouseMove += Form1_MouseMove;
             ResumeLayout(false);
         }

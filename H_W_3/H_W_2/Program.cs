@@ -1,4 +1,4 @@
-namespace HW
+namespace H_W_2
 {
     internal static class Program
     {

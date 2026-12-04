@@ -1,4 +1,4 @@
-namespace H_W_4
+namespace H_W_2
 {
     public partial class Form1 : Form
     {

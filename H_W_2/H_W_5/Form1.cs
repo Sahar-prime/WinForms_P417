@@ -1,6 +1,6 @@
 using System.Globalization;
 
-namespace H_W_7
+namespace H_W_5
 {
     public partial class Form1 : Form
     {
